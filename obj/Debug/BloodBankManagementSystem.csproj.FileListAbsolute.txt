@@ -1,0 +1,42 @@
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe.config
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.pdb
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.AssemblyReference.cache
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmDonors.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.frmHome.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.Properties.Resources.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmLogin.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmSplash.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmUsers.resources
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.GenerateResource.cache
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.exe
+D:\Timeless_Studios\BloodBankManagementSystem-master\BloodBankManagementSystem-master\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.pdb
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe.config
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.pdb
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.AssemblyReference.cache
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmDonors.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.frmHome.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.Properties.Resources.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmLogin.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmSplash.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmUsers.resources
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.GenerateResource.cache
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.exe
+C:\Users\ORIGINAL\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.pdb
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe.config
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.pdb
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmDonors.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.frmHome.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.Properties.Resources.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmLogin.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmSplash.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.UI.frmUsers.resources
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.GenerateResource.cache
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.exe
+C:\Users\Gamin\OneDrive\Desktop\New folder (2)\blood-donation-system\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.pdb
